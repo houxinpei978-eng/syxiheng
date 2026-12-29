@@ -1275,3 +1275,5 @@ xandr.com, 13799, RESELLER
 zmaticoo.com, 5135195, RESELLER
 brightcom.com, 23120, RESELLER
 thebrave.io, 1234634, RESELLER, c25b2154543746ac
+google.com, pub-7601144221383693, DIRECT, f08c47fec0942fa0
+google.com, pub-8283760407633104, DIRECT, f08c47fec0942fa0
